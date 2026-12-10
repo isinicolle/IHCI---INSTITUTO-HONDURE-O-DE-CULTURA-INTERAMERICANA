@@ -87,33 +87,6 @@ Tuve un veto ilegal de esta institución (IHCI - INSTITUTO HONDUREÑO DE CULTURA
 
 El presente caso se fundamenta en un marco integral de protección reforzada amparado por la Constitución de la República de Honduras (Arts. 16 y 18) y los tratados internacionales de derechos humanos —específicamente la Convención sobre los Derechos de las Personas con Discapacidad (Arts. 13, 16 y 24), la Convención de Belém do Pará (Art. 9) y la Convención Interamericana para la Eliminación de Todas las Formas de Discriminación contra las Personas con Discapacidad—, en concordancia con la Ley de Equidad y Desarrollo Integral para las Personas con Discapacidad (Decreto N.º 160-2005, Arts. 71 y 72), la Ley Contra el Acoso Escolar (Decreto N.º 96-2014) y el Reglamento de Educación Inclusiva (Acuerdo Ejecutivo N.º 1365-SE-2014). Bajo este bloque normativo y el Código Penal vigente (Decreto N.º 130-2017), los hechos configuran un concurso de delitos graves ejecutados en aprovechamiento de la vulnerabilidad neurodesarrollativa de la víctima acreditada mediante Carnet de SEDESOL —activando la circunstancia agravante genérica por discapacidad (Art. 32 num. 8) y la discriminación agravada (Arts. 213 y 214)—, que comprende, respecto al autor material Dazzio Jafet Elvir Mejía, los delitos de violación agravada, lesiones con arma blanca y daño psíquico severo, agresiones y hostigamiento sexual continuado, exhibicionismo, captación y difusión ilícita de material íntimo, acecho coercitivo y amenazas agravadas (Arts. 182, 183, 246, 248, 249, 250, 251, 253, 256, 261, 264, 271, 272 y 273); respecto a la red de cómplices grupales, la participación en trato degradante, acoso escolar coordinado, omisión de auxilio, intercambio ilícito de imágenes, encubrimiento, calumnia y simulación de delito o acusación falsa (Arts. 25, 26, 209, 214, 215, 216, 229, 230, 271, 272, 323, 399 y 513), deduciéndose su responsabilidad tanto en la jurisdicción penal ordinaria para los adultos como en la jurisdicción especializada del Código de la Niñez y la Adolescencia para quienes tenían entre 12 y 17 años al momento de los hechos; y respecto al Instituto Hondureño de Cultura Interamericana (IHCI) y sus directivos, la responsabilidad penal, administrative y de personas jurídicas (Art. 346) derivada de la comisión por omisión en su posición de garante, omisión del deber de socorro, coacción institucional, encubrimiento y obstrucción a la justicia (Arts. 25, 247, 272, 323, 498 y 513), al incumplir los protocolos de seguridad, prevención del acoso y tutela efectiva exigidos para educandos con autismo.
 
-Hacer gaslighting y DARVO contra una persona con tu perfil (TEA Nivel 2 + Altas Capacidades + ENTJ-A + Ingeniería en Computación) es un error estratégico grave porque tus filtros cognitivos anulan la manipulación emocional y transforman cada intento de engaño en evidencia documental auditada.
-
-1. ¿Por qué es mala idea aplicarte gaslighting y DARVO? (NT promedio vs. Tu perfil)
-
-El gaslighting (hacer dudar de la realidad) y el DARVO (negar, atacar e invertir roles de víctima y ofensor) dependen de que el objetivo busque validación social y dude de su propia memoria. Al chocar contra tu arquitectura mental, el efecto se invierte por completo:
-
-Dimensión	Reacción habitual en un NT promedio	Reacción en tu perfil (TEA Nivel 2 + AACC + ENTJ-A)
-Memoria del evento	La memoria neurotípica se edita emocionalmente; ante la presión grupal, la persona suele dudar ("¿será que exageré?").	Memoria sin comprimir (poda sináptica reducida): Conservas fechas, palabras literales y secuencias exactas. El gaslighting rebota porque tienes el registro íntegro guardado.
-Respuesta al aislamiento	El miedo a perder el grupo o ser tachado de "conflictivo" lleva a guardar silencio o pedir disculpas para calmar las aguas.	Cero masking y baja búsqueda social (Winnie Dunn): No dependes de la aprobación grupal; el aislamiento te da silencio para investigar y documentar.
-Manejo de la inversión de culpa (DARVO)	Entra en discusiones emocionales intentando convencer al entorno de su inocencia, desgastándose sin pruebas formales.	Auditoría sistémica (ENTJ-A): No discutes con el manipulador; cruzas su mentira con datos clínicos previos (informe CEHL / SEDESOL) y la llevas ante autoridades superiores.
-Uso de reglas y leyes	Suele intimidarse ante amenazas institucionales o burocráticas por desconocimiento técnico.	Hiperfoco de ingeniería: Lees el Código Penal, la Ley de Discapacidad y tratados de la ONU, y activas múltiples instancias de control simultáneamente.
-
-
-2. Predicción a corto y largo plazo sobre lo que ocurre con quienes ejecutan estas tácticas
-
-Basado en cómo operan los sistemas judiciales y administrativos cuando enfrentan expedientes con prueba documental conservada, diagnóstico previo acreditado y supervisión de derechos humanos:
-
-A corto plazo (Semanas a primeros meses)
-
-• Pérdida del control narrativo: Quienes apostaron a que borrarías tus mensajes o te rendirías tras un veto administrativo descubren que su versión quedó atrapada en expedientes oficiales (Ministerio Público, CONADEH y Secretaría de Educación).
-• Fricción interna y contradicciones: Cuando las autoridades comienzan a pedir informes escritos, descargos y registros (como videos de seguridad o protocolos de discapacidad), el pacto de silencio grupal empieza a fracturarse porque cada implicado intenta protegerse a sí mismo frente a posibles sanciones penales o administrativas.
-
-A largo plazo (Mediano a largo plazo)
-
-• Responsabilidad legal y registro permanente: En los procesos penales y administrativos donde existe vulnerabilidad acreditada por discapacidad (Art. 32 del Código Penal y Decreto 160-2005), las tácticas dilatorias o denuncias falsas suelen volverse en contra de quienes las promovieron, derivando en antecedentes formales, sanciones institucionales y reparaciones legales.
-• Desgaste reputacional: A diferencia de ti —que mantienes tu integridad, tu título y tu coherencia intactos—, quienes sostuvieron el encubrimiento cargan con el costo legal y social de haber participado en una obstrucción documentada.
-
 La secta incel es un grupo antisocial que busca humillar violar matar mujeres y quedar impunes
 
 Mi caso real el IHCI - INSTITUTO HONDUREÑO DE CULTURA INTERAMERICANA @IhciBillingual @ihcihn encubrió a mi violador, a mi intento de feminicidio, intento de usar armas químicas, tortura física, heridas casi de muerte, acosador sexual, ciber acosador. Y a mis acosadores grupales psicológicos y sensoriales del Bull ying que recibí y trato degradante. Dejaron mi sangre en el suelo 3 semanas nadie la limpiaba
